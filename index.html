@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radio Gamer - Stream Overlay</title>
+<link rel="stylesheet" href="css/overlay.css">
+</head>
+<body>
+
+<!-- Background -->
+<div class="bg-layer">
+  <div class="bg-gradient"></div>
+  <div class="grid-overlay"></div>
+  <div class="scanlines"></div>
+</div>
+
+<!-- Particles -->
+<div id="particles"></div>
+
+<!-- Corner Accents -->
+<div class="corner tl"></div>
+<div class="corner tr"></div>
+<div class="corner bl"></div>
+<div class="corner br"></div>
+
+<!-- Side Lines -->
+<div class="side-line left"></div>
+<div class="side-line right"></div>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="logo-area">
+    <div class="logo-icon">&#9819;</div>
+    <span class="logo-text">Radio Gamer</span>
+  </div>
+  <div class="live-badge">
+    <span class="live-dot"></span>
+    EN VIVO
+  </div>
+  <div class="top-info">
+    <span>&#127911; twitch.tv/ganech88</span>
+    <span class="clock" id="clock"></span>
+  </div>
+</div>
+
+<!-- === CENTRAL GAME GALLERY === -->
+<div class="gallery-container">
+  <div class="gallery-frame" id="gallery"></div>
+  <div class="gallery-label">&#127918; Universo Gamer</div>
+  <div class="gallery-dots" id="galleryDots"></div>
+</div>
+
+<!-- Chat Frame Label -->
+<div class="chat-frame">
+  <div class="chat-header">Chat en vivo</div>
+</div>
+
+<!-- Wave Decoration -->
+<div class="wave-container">
+  <svg viewBox="0 0 1920 60" preserveAspectRatio="none">
+    <path class="wave-path" d="M0,30 Q80,5 160,30 T320,30 T480,30 T640,30 T800,30 T960,30 T1120,30 T1280,30 T1440,30 T1600,30 T1760,30 T1920,30" />
+    <path class="wave-path secondary" d="M0,30 Q80,55 160,30 T320,30 T480,30 T640,30 T800,30 T960,30 T1120,30 T1280,30 T1440,30 T1600,30 T1760,30 T1920,30" />
+  </svg>
+</div>
+
+<!-- Bottom Player Bar -->
+<div class="player-bar">
+  <div class="visualizer" id="visualizer"></div>
+  <div class="player-bar-info">
+    <div class="now-playing-label">&#9835; Escuchando en Radio Gamer</div>
+    <div class="pretzel-badge">
+      <span class="dot"></span>
+      Pretzel Rocks &middot; DMCA Safe
+    </div>
+  </div>
+  <div class="visualizer" id="visualizer2"></div>
+</div>
+
+<!-- Social Area -->
+<div class="social-area">
+  <div class="social-tag">
+    <span>&#9829;</span>
+    <span>ganech88</span>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/overlay.js"></script>
+</body>
+</html>
